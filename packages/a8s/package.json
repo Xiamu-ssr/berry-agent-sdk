@@ -15,6 +15,7 @@
     "dev": "tsc -w"
   },
   "dependencies": {
+    "@berry-agent/cluster-protocol": "*",
     "@berry-agent/runtime": "*",
     "@berry-agent/worker": "*"
   },
